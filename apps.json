@@ -449,11 +449,11 @@
     {
       "id": "manga-slayer",
       "packageName": "com.abmo.mangaslayer",
-      "versionCode": 46,
-      "versionName": "3.1.8",
+      "versionCode": 47,
+      "versionName": "3.2.0",
       "minSdk": 23,
-      "size": 11615981,
-      "sha256": "e50e5f7ef6e97860bee2745dac1b54781488c6ff179dff444c996c9126c3c90d",
+      "size": 11674616,
+      "sha256": "bf0b1525b3007c703202a68e4b271ba32bc46decf5b390ff2d8f57942e01f04d",
       "certificateSha256": "c84a3635f877f0ac0e28488f7dbb70bb652cf21fe70d8a6c7d2a0252d9b0d167",
       "icon": "manga-slayer.png",
       "supportedAbis": [
@@ -465,7 +465,7 @@
       "name": "Manga Slayer",
       "subtitle": "مانجا سلاير",
       "summary": "قراءة المانجا المترجمة للعربية.",
-      "description": "مانجا سلاير لقراءة المانجا المترجمة للعربية. الإصدار المستقر 3.1.8 من المصدر المرتبط بموقع mangaslayers.com يتضمن إصلاح عدم تحميل الصور، بحسب المطوّر. نسخة universal بتوقيعها الأصلي، وتتطلب Android 6 أو أحدث.",
+      "description": "مانجا سلاير لقراءة المانجا المترجمة للعربية. يتضمن الإصدار المستقر 3.2.0 إصلاح تحميل الفصول وتحسين استقرار التنزيل وفق ملاحظات المطوّر. نسخة لجميع المعماريات بتوقيع المطوّر الأصلي، وتتطلب Android 6 أو أحدث.",
       "sourceUrl": "https://mangaslayers.com/",
       "badge": "النسخة المستقرة",
       "features": [
@@ -474,20 +474,27 @@
           "text": "مكتبة مانجا مترجمة للعربية وواجهة لقراءة الفصول."
         },
         {
-          "title": "إصلاح تحميل الصور",
-          "text": "الإصدار المستقر 3.1.8 يتضمن إصلاح عدم تحميل الصور بحسب ملاحظات المطوّر."
+          "title": "إصلاح تحميل الفصول",
+          "text": "إصلاح تعذّر تحميل بعض الفصول."
+        },
+        {
+          "title": "استقرار التنزيل",
+          "text": "إصلاح انتهاء مهلة خدمة التنزيل على Android 15 و16 و17."
         }
       ],
       "changes": [
-        "إصلاح مشكلة عدم تحميل الصور، بحسب ملاحظات المطوّر للإصدار المستقر 3.1.8."
+        "إصلاح تعذّر تحميل بعض الفصول.",
+        "إضافة البنية الأولية لنقل الفصول المعلّمة.",
+        "إصلاح انتهاء مهلة خدمة التنزيل على Android 15 و16 و17.",
+        "إصلاح خطأ في مكوّن التنقل بين الصفحات القديم."
       ],
       "category": "apps",
       "android": "Android 6+",
-      "changesTitle": "ما الجديد في إصدار 3.1.8",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/manga-slayer-v3.1.8",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/manga-slayer-v3.1.8/Manga-Slayer-3.1.8.apk",
-      "metadataVersionCode": 46,
-      "sourceReleaseUrl": "https://github.com/abdlhay/Manga_slayer/releases/tag/3.18"
+      "changesTitle": "ما الجديد في إصدار 3.2.0",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/manga-slayer-v3.2.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/manga-slayer-v3.2.0/Manga-Slayer-3.2.0.apk",
+      "metadataVersionCode": 47,
+      "sourceReleaseUrl": "https://github.com/abdlhay/Manga_slayer/releases/tag/3.2.0"
     },
     {
       "id": "r4s-coffin",
@@ -770,7 +777,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-01T10:01:30.091732+00:00",
+  "updatedAt": "2026-12-02T20:50:28.465635+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
