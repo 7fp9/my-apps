@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.1.0",
-    "versionCode": 62
+    "versionName": "3.1.1",
+    "versionCode": 63
   },
   "apps": [
     {
@@ -665,23 +665,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.1.0",
-      "versionCode": 62,
+      "versionName": "3.1.1",
+      "versionCode": 63,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 7843350,
-      "sha256": "97b6e5da316693664670665b423c1fb608479efdf2b9af2741021e1019d42f21",
+      "size": 7843294,
+      "sha256": "c434b72e256cfa2df39afb7da4483c5a9fffb1771c33de09326c8daec16401a4",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.0/ROCKS-App-3.1.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.1/ROCKS-App-3.1.1.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.1",
       "icon": "brand.svg",
       "badge": "مستقرة · تحديث إجباري",
-      "changesTitle": "ما الجديد في إصدار 3.1.0",
+      "changesTitle": "ما الجديد في إصدار 3.1.1",
       "changes": [
-        "صندوق إعلانات داخل روكس آب للتحديثات والعروض ورسائل المطوّر.",
-        "استقبال اختياري في شريط إشعارات أندرويد، مع إمكانية الإيقاف والمزامنة يدويًا.",
-        "إرسال عام أو مجدول بتوقيت الرياض من تطبيق روكس نوتيفيكيشن الخاص بالمطوّر."
+        "استقبال الإعلانات العامة تلقائيًا داخل روكس آب، مع مزامنة أثناء الاستخدام وفي الخلفية.",
+        "تفعيل استقبال الإعلانات في شريط أندرويد افتراضيًا، ويطلب النظام الإذن عند الحاجة.",
+        "حذف إعلان يحرر خانته في حد يوم النشر. إرسال الإعلان العام لا يحتاج رمز استقبال."
       ],
       "features": [
         {
@@ -701,9 +701,9 @@
           "text": "انتقالات محسّنة وتأثير للضغط المطوّل، مع احترام تقليل الحركة."
         }
       ],
-      "mandatoryVersionCode": 62,
-      "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.0 لمتابعة الاستخدام.",
-      "metadataVersionCode": 62
+      "mandatoryVersionCode": 63,
+      "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.1 لمتابعة الاستخدام.",
+      "metadataVersionCode": 63
     },
     {
       "id": "wit-anime",
@@ -775,7 +775,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-03T17:27:18.791808+00:00",
+  "updatedAt": "2026-12-03T17:49:40.679046+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
