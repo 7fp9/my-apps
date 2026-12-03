@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.1.1",
-    "versionCode": 63
+    "versionName": "3.1.2",
+    "versionCode": 64
   },
   "apps": [
     {
@@ -665,23 +665,22 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.1.1",
-      "versionCode": 63,
+      "versionName": "3.1.2",
+      "versionCode": 64,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 7843294,
-      "sha256": "c434b72e256cfa2df39afb7da4483c5a9fffb1771c33de09326c8daec16401a4",
+      "size": 7842874,
+      "sha256": "de9d70603d9603bae1110725b10c27cc53d395ad1a96046786ab1766ffb1c4ec",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.1/ROCKS-App-3.1.1.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.1",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.2/ROCKS-App-3.1.2.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.2",
       "icon": "brand.svg",
       "badge": "مستقرة · تحديث إجباري",
-      "changesTitle": "ما الجديد في إصدار 3.1.1",
+      "changesTitle": "ما الجديد في إصدار 3.1.2",
       "changes": [
-        "استقبال الإعلانات العامة تلقائيًا داخل روكس آب، مع مزامنة أثناء الاستخدام وفي الخلفية.",
-        "تفعيل استقبال الإعلانات في شريط أندرويد افتراضيًا، ويطلب النظام الإذن عند الحاجة.",
-        "حذف إعلان يحرر خانته في حد يوم النشر. إرسال الإعلان العام لا يحتاج رمز استقبال."
+        "تبسيط صفحة إعلانات روكس آب وإزالة قسم إشعارات أندرويد وخيار الإيقاف داخل المتجر.",
+        "استمرار استقبال الإعلانات ومزامنتها تلقائيًا. تظهر في شريط الإشعارات حسب إذن النظام."
       ],
       "features": [
         {
@@ -701,9 +700,9 @@
           "text": "انتقالات محسّنة وتأثير للضغط المطوّل، مع احترام تقليل الحركة."
         }
       ],
-      "mandatoryVersionCode": 63,
-      "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.1 لمتابعة الاستخدام.",
-      "metadataVersionCode": 63
+      "mandatoryVersionCode": 64,
+      "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.2 لمتابعة الاستخدام.",
+      "metadataVersionCode": 64
     },
     {
       "id": "wit-anime",
@@ -775,7 +774,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-03T17:49:40.679046+00:00",
+  "updatedAt": "2026-12-03T17:54:26.138176+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
