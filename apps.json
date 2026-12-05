@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.1.2",
-    "versionCode": 64
+    "versionName": "3.1.3",
+    "versionCode": 65
   },
   "apps": [
     {
@@ -665,22 +665,21 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.1.2",
-      "versionCode": 64,
+      "versionName": "3.1.3",
+      "versionCode": 65,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 7842874,
-      "sha256": "de9d70603d9603bae1110725b10c27cc53d395ad1a96046786ab1766ffb1c4ec",
+      "size": 7849987,
+      "sha256": "8d800a721041a29c75a5dd3037db55329a45fb74966983097cf2a44ec465d8b8",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.2/ROCKS-App-3.1.2.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.2",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.3/ROCKS-App-3.1.3.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.3",
       "icon": "brand.svg",
-      "badge": "مستقرة · تحديث إجباري",
-      "changesTitle": "ما الجديد في إصدار 3.1.2",
+      "badge": "مستقرة",
+      "changesTitle": "ما الجديد في إصدار 3.1.3",
       "changes": [
-        "تبسيط صفحة إعلانات روكس آب وإزالة قسم إشعارات أندرويد وخيار الإيقاف داخل المتجر.",
-        "استمرار استقبال الإعلانات ومزامنتها تلقائيًا. تظهر في شريط الإشعارات حسب إذن النظام."
+        "إضافة حرب الحوش المجانية إلى قسمَي الكل والألعاب."
       ],
       "features": [
         {
@@ -701,8 +700,8 @@
         }
       ],
       "mandatoryVersionCode": 64,
-      "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.2 لمتابعة الاستخدام.",
-      "metadataVersionCode": 64
+      "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
+      "metadataVersionCode": 65
     },
     {
       "id": "wit-anime",
@@ -767,6 +766,34 @@
         "tablet"
       ],
       "changesTitle": "ما الجديد في إصدار 3.0"
+    },
+    {
+      "id": "hosh-war",
+      "name": "حرب الحوش",
+      "subtitle": "Hosh War",
+      "category": "games",
+      "summary": "لعبة رميات ثلاثية الأبعاد، تلعبها لحالك أو مع أصحابك.",
+      "description": "اختر قبطانك وساحتك. العب ضد الكمبيوتر، أو على نفس الجهاز، أو في غرف أونلاين لشخصين أو ثلاثة. التحميل واللعب مجانيان بدون اشتراك.",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "packageName": "com.rocks.hoshwar",
+      "minSdk": 26,
+      "android": "أندرويد 8+ · ARM64 وx86_64",
+      "size": 215322299,
+      "sha256": "8c588d15c8b58d0dd574ef4b84bc42e02d121e67202bba8864c2733b58d5417c",
+      "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/hosh-war-v0.1.0/Hosh-War-0.1.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/hosh-war-v0.1.0",
+      "icon": "hosh-war.png",
+      "badge": "مجانية",
+      "paid": false,
+      "changesTitle": "ما الجديد في حرب الحوش",
+      "changes": [
+        "طور ضد الكمبيوتر، ولعب لشخصين على جهاز واحد، وغرف أونلاين لشخصين أو ثلاثة.",
+        "ثلاث ساحات وخمسة قادة، مع دعم اللعب دون اتصال في الأطوار المحلية."
+      ],
+      "features": [],
+      "metadataVersionCode": 1
     }
   ],
   "features": {
@@ -774,7 +801,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-03T17:54:26.138176+00:00",
+  "updatedAt": "2026-12-05T06:54:25.953396+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
