@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.1.3",
-    "versionCode": 65
+    "versionName": "3.1.4",
+    "versionCode": 66
   },
   "apps": [
     {
@@ -665,21 +665,22 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.1.3",
-      "versionCode": 65,
+      "versionName": "3.1.4",
+      "versionCode": 66,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 7849987,
-      "sha256": "8d800a721041a29c75a5dd3037db55329a45fb74966983097cf2a44ec465d8b8",
+      "size": 7851251,
+      "sha256": "a64042f602f3bf92ae8c1f53a1353bcabe907974505001a169b83604bdbdc028",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.3/ROCKS-App-3.1.3.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.3",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.4/ROCKS-App-3.1.4.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.4",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 3.1.3",
+      "changesTitle": "ما الجديد في إصدار 3.1.4",
       "changes": [
-        "إضافة حرب الحوش المجانية إلى قسمَي الكل والألعاب."
+        "عرض ٣ أشهر مجانًا من بريميوم في خانة العروض، بتفعيل مباشر مرة واحدة لكل جهاز.",
+        "تُضاف مدة العرض إلى نهاية الاشتراك الساري. ينتهي التسجيل في العرض يوم ٢٧ ديسمبر ٢٠٢٦ الساعة ٣:١٩ مساءً بتوقيت الرياض."
       ],
       "features": [
         {
@@ -701,7 +702,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 65
+      "metadataVersionCode": 66
     },
     {
       "id": "wit-anime",
@@ -801,7 +802,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-05T06:54:25.953396+00:00",
+  "updatedAt": "2026-12-06T12:28:55.982692+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
