@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.4.0",
-    "versionCode": 70
+    "versionName": "3.5.0",
+    "versionCode": 71
   },
   "apps": [
     {
@@ -605,23 +605,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.4.0",
-      "versionCode": 70,
+      "versionName": "3.5.0",
+      "versionCode": 71,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 77188378,
-      "sha256": "7a8b4cbcd070051a25c136d09ab30d61ad3d1d6e5ec0e81f47f1f7fd95e1cc3f",
+      "size": 77328431,
+      "sha256": "8bb83a5228f9b947275391830ef11081757a11b786a82acbcf17cdcedd4ec33f",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.4.0/ROCKS-App-3.4.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.4.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.5.0/ROCKS-App-3.5.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.5.0",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 3.4.0",
+      "changesTitle": "ما الجديد في إصدار 3.5.0",
       "changes": [
-        "أخبار أوفرواتش متصلة بـ Blizzard، مع إشارات لآخر تحديث وترجمة عربية تلقائية على الجهاز.",
-        "بطاقة الموسم السادس وهدسون فوق تغييرات الأبطال، وخلفية موسمية وحركة للبطاقات عند التمرير.",
-        "رقم أيام الاشتراك يفتح إدارة الاشتراك، ومظهر المتجر يبدأ حسب النظام."
+        "شعار أوفرواتش دائري بنسختين يمكن التبديل بينهما من صفحة الأخبار، بجانب شعار Overwatch النصي.",
+        "تظهر البطاقات بحركة عند أول مرور عليها وتبقى ظاهرة عند الرجوع.",
+        "أدوات المتجر في الرئيسية فقط، مع عناوين ثابتة وصفحات مستقلة للتنزيلات وتحديثات التطبيقات والإعدادات."
       ],
       "features": [
         {
@@ -643,7 +643,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 70
+      "metadataVersionCode": 71
     },
     {
       "id": "wit-anime",
@@ -743,7 +743,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-08T20:56:17.746Z",
+  "updatedAt": "2026-12-08T21:08:16.502Z",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
