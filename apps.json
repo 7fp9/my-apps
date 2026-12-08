@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.1.5",
-    "versionCode": 67
+    "versionName": "3.1.6",
+    "versionCode": 68
   },
   "apps": [
     {
@@ -549,13 +549,13 @@
       "category": "apps",
       "summary": "قارئ مانغا مجاني بواجهة عربية وخمسة مصادر عربية جاهزة.",
       "description": "ينظّم روكس مانغا مكتبتك وسجل القراءة والتنزيلات. يفتح مجانًا دون اشتراك. تظهر المصادر العربية الخمسة في «تصفّح ← المصادر» عند أول تشغيل بعد التثبيت أو التحديث. تُجهّز المصادر دون اتصال، ويتطلب تصفّح أعمالها اتصالًا بمواقعها.\n\nمستجدات إصدار 1.1.1-rocks\n• تحديث أيقونة أندرويد إلى شعار الكتاب بحرف R وكلمة «مانغا».\n• إزالة أزرار التواصل وروابط التراخيص من شاشة «حول التطبيق».\n• استبدال «المساعدة» بزر ROCKS APP. يفتح المتجر المثبّت أو يعرض تنزيل أحدث إصدار رسمي مع التحقق من الملف قبل التثبيت.",
-      "versionName": "1.1.1-rocks",
-      "versionCode": 33,
+      "versionName": "1.1.2-rocks",
+      "versionCode": 34,
       "packageName": "app.rocks.manga",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 136842693,
-      "sha256": "c62e740aa3cf15350051afc62ff1be606c4242c054eb20bbbacd3fbb86329e95",
+      "size": 136853451,
+      "sha256": "3cdc72a0425aea0dcc9867be34a243987a03b63f99fd9b578ae5456732ecd81d",
       "certificateSha256": "9cec179bfa2da9e82fe3df0fcc812a739f73af41724a85b499d2fc790750a42e",
       "supportedAbis": [
         "arm64-v8a",
@@ -563,8 +563,8 @@
         "x86",
         "x86_64"
       ],
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-manga-v1.1.1/ROCKS-Manga-1.1.1.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-manga-v1.1.1",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-manga-v1.1.2/ROCKS-Manga-1.1.2.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-manga-v1.1.2",
       "icon": "rocks-manga.svg",
       "badge": "مجاني",
       "features": [
@@ -585,19 +585,17 @@
           "text": "يمكن تحديث المصادر أو حذفها من تبويب الإضافات."
         }
       ],
-      "changesTitle": "ما الجديد في إصدار 1.1.1-rocks",
+      "changesTitle": "ما الجديد في روكس مانغا 1.1.2",
       "changes": [
-        "تحديث أيقونة أندرويد إلى شعار الكتاب بحرف R وكلمة «مانغا».",
-        "إزالة أزرار التواصل وروابط التراخيص من شاشة «حول التطبيق».",
-        "استبدال «المساعدة» بزر ROCKS APP. يفتح المتجر المثبّت أو يعرض تنزيل أحدث إصدار رسمي مع التحقق من الملف قبل التثبيت."
+        "أيقونة التثبيت وشاشة التطبيقات تستخدم تصميم الكتاب التركوازي نفسه الموجود في روكس آب.",
+        "تحديث مدخل مانغا في شاشة التطبيقات لتجديد الأيقونة عند الترقية."
       ],
       "baseDescription": "ينظّم روكس مانغا مكتبتك وسجل القراءة والتنزيلات. يفتح مجانًا دون اشتراك. تظهر المصادر العربية الخمسة في «تصفّح ← المصادر» عند أول تشغيل بعد التثبيت أو التحديث. تُجهّز المصادر دون اتصال، ويتطلب تصفّح أعمالها اتصالًا بمواقعها.",
-      "metadataVersionCode": 33,
-      "metadataVersionName": "1.1.1-rocks",
-      "releaseNotes": "# ROCKS Manga 1.1.1\n\n- تحديث أيقونة أندرويد إلى شعار الكتاب بحرف R وكلمة «مانغا».\n- إزالة أزرار التواصل وروابط التراخيص من شاشة «حول التطبيق».\n- استبدال «المساعدة» بزر ROCKS APP. يفتح المتجر المثبّت أو يعرض تنزيل أحدث إصدار رسمي مع التحقق من الملف قبل التثبيت.\n\nثبّت التحديث فوق نسختك الحالية للاحتفاظ بمكتبتك.\n\nنسخة معدّلة من Mihon. تتوفر الشيفرة المصدرية المعدّلة وإشعارات الترخيص ضمن مرفقات الإصدار.",
-      "metadataReleaseId": 473225258,
-      "metadataUpdatedAt": "2026-12-08T04:12:19.440366+00:00",
-      "metadataDescriptionSha256": "817b815ea721f23ce0b5495de316a0659c44f071d0ae075fa3e54dc7cae1307a"
+      "metadataVersionCode": 34,
+      "metadataVersionName": "1.1.2-rocks",
+      "releaseNotes": "# ROCKS Manga 1.1.2\n\n- أيقونة التثبيت وشاشة التطبيقات تستخدم تصميم الكتاب التركوازي نفسه الموجود في روكس آب.\n- تحديث مدخل مانغا في شاشة التطبيقات لتجديد الأيقونة عند الترقية.\n\nثبّت التحديث فوق النسخة الحالية للاحتفاظ بالمكتبة. نسخة معدّلة من Mihon، والشيفرة وإشعارات الترخيص مرفقة.\n",
+      "metadataReleaseId": 473292655,
+      "metadataUpdatedAt": "2026-12-08T05:51:33.097088+00:00"
     },
     {
       "id": "rocks-app",
@@ -606,22 +604,22 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.1.5",
-      "versionCode": 67,
+      "versionName": "3.1.6",
+      "versionCode": 68,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 7850539,
-      "sha256": "1ebd3a55787f5f6d0b00df3f65389947da33de8a2b1060352242054d95334de5",
+      "size": 7850467,
+      "sha256": "ad420cfca769fb397f1db72e68a6d4e928d42b9cd7d5de5bd69458a31ca522ce",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.5/ROCKS-App-3.1.5.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.5",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.6/ROCKS-App-3.1.6.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.6",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في روكس آب 3.1.5",
+      "changesTitle": "ما الجديد في روكس آب 3.1.6",
       "changes": [
-        "روكس مانغا 1.1.0 متاح مجانًا. يمكن تنزيله وتحديثه وفتحه دون اشتراك بريميوم.",
-        "تحديث بطاقة روكس مانغا بالشعار الجديد وتفاصيل الإصدار."
+        "تحديث فهرس روكس آب المضمّن إلى مانغا 1.1.2 بالأيقونة الجديدة.",
+        "يعرض المتجر رابط ملف التثبيت الجديد ويطلب إعادة تحميل أي ملف قديم لمانغا بعد تحديث الفهرس."
       ],
       "features": [
         {
@@ -643,7 +641,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 67
+      "metadataVersionCode": 68
     },
     {
       "id": "wit-anime",
@@ -743,7 +741,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-08T04:12:19.440396+00:00",
+  "updatedAt": "2026-12-08T05:51:33.102859+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
