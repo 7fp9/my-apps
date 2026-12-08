@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.1.6",
-    "versionCode": 68
+    "versionName": "3.1.7",
+    "versionCode": 69
   },
   "apps": [
     {
@@ -605,22 +605,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.1.6",
-      "versionCode": 68,
+      "versionName": "3.1.7",
+      "versionCode": 69,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 7850467,
-      "sha256": "ad420cfca769fb397f1db72e68a6d4e928d42b9cd7d5de5bd69458a31ca522ce",
+      "size": 11278901,
+      "sha256": "94b84203296e769f91243a5df4e091aa4ee9d56490eb50a6d68b1d6242c98c17",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.6/ROCKS-App-3.1.6.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.6",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.1.7/ROCKS-App-3.1.7.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.1.7",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في روكس آب 3.1.6",
+      "changesTitle": "ما الجديد في إصدار 3.1.7",
       "changes": [
-        "تحديث فهرس روكس آب المضمّن إلى مانغا 1.1.2 بالأيقونة الجديدة.",
-        "يعرض المتجر رابط ملف التثبيت الجديد ويطلب إعادة تحميل أي ملف قديم لمانغا بعد تحديث الفهرس."
+        "إضافة أخبار أوفرواتش، مع عرض عربي لتغييرات ٨ ديسمبر ٢٠٢٦ بالأرقام والصور.",
+        "استبدال شاشة مكافأة الإعلانات بعدّاد الأيام المتبقية ونقل إدارة الاشتراك إلى الإعدادات.",
+        "تحسين عرض بطاقات الأخبار على الجوال والتابلت."
       ],
       "features": [
         {
@@ -642,7 +643,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 68
+      "metadataVersionCode": 69
     },
     {
       "id": "wit-anime",
@@ -742,7 +743,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-08T05:51:38.833766+00:00",
+  "updatedAt": "2026-12-08T20:41:03.724Z",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
