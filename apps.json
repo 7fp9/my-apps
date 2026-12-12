@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.6.0",
-    "versionCode": 72
+    "versionName": "3.7.0",
+    "versionCode": 73
   },
   "apps": [
     {
@@ -605,25 +605,25 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.6.0",
-      "versionCode": 72,
+      "versionName": "3.7.0",
+      "versionCode": 73,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41153312,
-      "sha256": "917dfffa6948d4f828757611d13cf2884bdf1dd080e17da61d705f017611b458",
+      "size": 41151045,
+      "sha256": "5ea7726e35850b603b34443c006d925d211a7056817e63687c8c408b833c3e4b",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.6.0/ROCKS-App-3.6.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.6.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.7.0/ROCKS-App-3.7.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.7.0",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 3.6.0",
+      "changesTitle": "ما الجديد في إصدار 3.7.0",
       "changes": [
-        "عرض التطبيقات في قائمة بسيطة وإصلاح نص حالة روكس أنيمي.",
-        "تبويبات داخل تطبيقات الذهبي وإدارة تنزيل ملفات APK.",
-        "إعادة تصميم تحديثات المتجر، مع صفحة لمعلومات الإصدار ومثبّت التطبيقات في الإعدادات.",
-        "ضغط المكتبات لتقليل حجم التنزيل مع الحفاظ على الترجمة.",
-        "ربط الألعاب المدفوعة بجهاز المطور والتحقق ببصمة الإصبع."
+        "شريط علوي أصغر، مع إخفاء جرس الإعلانات بعد الاطلاع عليه.",
+        "مظهران فقط، أحمر سمائي افتراضي وأزرق سمائي.",
+        "ستة أشهر بريميوم للمستخدمين الذين لم يفعّلوا العرض السابق، مع حفظ مدة الثلاثة أشهر للمفعّلين.",
+        "عودة عرض برايم فيديو بعد ٧٢ ساعة بالأسعار السابقة.",
+        "لوحات لتطبيقات الذهبي داخل المتجر والموقع، وتبسيط صفحة التحقق من التحديث."
       ],
       "features": [
         {
@@ -645,7 +645,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 72
+      "metadataVersionCode": 73
     },
     {
       "id": "wit-anime",
@@ -745,13 +745,13 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-12T19:14:50.960130+00:00",
+  "updatedAt": "2026-12-12T19:55:20.612545+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
   },
   "primeOffer260": {
-    "startsAt": 1794737087000,
-    "endsAt": 1795169087000
+    "startsAt": 1797364265000,
+    "endsAt": 1797796265000
   }
 }
