@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.5.0",
-    "versionCode": 71
+    "versionName": "3.6.0",
+    "versionCode": 72
   },
   "apps": [
     {
@@ -605,23 +605,25 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.5.0",
-      "versionCode": 71,
+      "versionName": "3.6.0",
+      "versionCode": 72,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 77328431,
-      "sha256": "8bb83a5228f9b947275391830ef11081757a11b786a82acbcf17cdcedd4ec33f",
+      "size": 41153312,
+      "sha256": "917dfffa6948d4f828757611d13cf2884bdf1dd080e17da61d705f017611b458",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.5.0/ROCKS-App-3.5.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.5.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.6.0/ROCKS-App-3.6.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.6.0",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 3.5.0",
+      "changesTitle": "ما الجديد في إصدار 3.6.0",
       "changes": [
-        "شعار أوفرواتش دائري بنسختين يمكن التبديل بينهما من صفحة الأخبار، بجانب شعار Overwatch النصي.",
-        "تظهر البطاقات بحركة عند أول مرور عليها وتبقى ظاهرة عند الرجوع.",
-        "أدوات المتجر في الرئيسية فقط، مع عناوين ثابتة وصفحات مستقلة للتنزيلات وتحديثات التطبيقات والإعدادات."
+        "عرض التطبيقات في قائمة بسيطة وإصلاح نص حالة روكس أنيمي.",
+        "تبويبات داخل تطبيقات الذهبي وإدارة تنزيل ملفات APK.",
+        "إعادة تصميم تحديثات المتجر، مع صفحة لمعلومات الإصدار ومثبّت التطبيقات في الإعدادات.",
+        "ضغط المكتبات لتقليل حجم التنزيل مع الحفاظ على الترجمة.",
+        "ربط الألعاب المدفوعة بجهاز المطور والتحقق ببصمة الإصبع."
       ],
       "features": [
         {
@@ -643,7 +645,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 71
+      "metadataVersionCode": 72
     },
     {
       "id": "wit-anime",
@@ -743,7 +745,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-08T21:08:16.502Z",
+  "updatedAt": "2026-12-12T19:14:50.960130+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
