@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "4.1.0",
-    "versionCode": 77
+    "versionName": "4.1.1",
+    "versionCode": 78
   },
   "apps": [
     {
@@ -605,23 +605,21 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "4.1.0",
-      "versionCode": 77,
+      "versionName": "4.1.1",
+      "versionCode": 78,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41155808,
-      "sha256": "5e73e28814ab528cf17754c7ed41f1d78a1578a679b077464d8aef2bb8b86d47",
+      "size": 41155664,
+      "sha256": "d7360e5a8d166022d91c0db79b8123585c59ec93c30f86a5a22c6dc19825b6b0",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.1.0/ROCKS-App-4.1.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.1.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.1.1/ROCKS-App-4.1.1.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.1.1",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 4.1.0",
+      "changesTitle": "ما الجديد في إصدار 4.1.1",
       "changes": [
-        "هدية الشتاء تفتح التطبيقات المشمولة لمدة ستة أشهر عند التفعيل.",
-        "استعادة الاشتراك من الجهاز نفسه خلال ٤٨ ساعة من الإلغاء مع حفظ الموعد الأصلي.",
-        "حركة تحقق جديدة وإزالة دليل المميزات وسجل الإصدارات من صفحة حول روكس آب."
+        "مؤشر دائري يدور بسلاسة أثناء التحقق من التحديثات."
       ],
       "features": [
         {
@@ -643,7 +641,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 77
+      "metadataVersionCode": 78
     },
     {
       "id": "wit-anime",
@@ -743,7 +741,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-12T20:30:32.922372+00:00",
+  "updatedAt": "2026-12-12T20:34:11.134919+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
