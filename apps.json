@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "3.7.1",
-    "versionCode": 74
+    "versionName": "3.8.0",
+    "versionCode": 75
   },
   "apps": [
     {
@@ -605,25 +605,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "3.7.1",
-      "versionCode": 74,
+      "versionName": "3.8.0",
+      "versionCode": 75,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41151065,
-      "sha256": "685bc7ba0f99e9006bf720aba01aa9e6246694b125c3fac200d35e50e625ddd5",
+      "size": 41152005,
+      "sha256": "d037bbd87d47995c9b2d8fe1042adb6800f0680acaa8ca4b4e290cf360328468",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.7.1/ROCKS-App-3.7.1.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.7.1",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v3.8.0/ROCKS-App-3.8.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v3.8.0",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 3.7.1",
+      "changesTitle": "ما الجديد في إصدار 3.8.0",
       "changes": [
-        "شريط علوي أصغر، مع إخفاء جرس الإعلانات بعد الاطلاع عليه.",
-        "مظهران فقط، أحمر سمائي افتراضي وأزرق سمائي.",
-        "إضافة ٩٠ يومًا مجانية إلى مدة من فعّل عرض الثلاثة أشهر سابقًا.",
-        "عودة عرض برايم فيديو بعد ٧٢ ساعة بالأسعار السابقة.",
-        "لوحات لتطبيقات الذهبي داخل المتجر والموقع، وتبسيط صفحة التحقق من التحديث."
+        "إصلاح توقف الإقلاع والرجوع إلى الرئيسية عند وجود إشعارات.",
+        "استعادة أوضاع الفاتح والداكن وسمة الجهاز، وعرض اللونين في مستطيلين.",
+        "ضبط زر عرض معلومات التحديث داخل بطاقة التحقق."
       ],
       "features": [
         {
@@ -645,7 +643,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 74
+      "metadataVersionCode": 75
     },
     {
       "id": "wit-anime",
@@ -745,7 +743,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-12T19:57:26.465908+00:00",
+  "updatedAt": "2026-12-12T20:05:23.117211+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
