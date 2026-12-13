@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "4.5.0",
-    "versionCode": 79
+    "versionName": "4.5.1",
+    "versionCode": 80
   },
   "apps": [
     {
@@ -605,25 +605,24 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "4.5.0",
-      "versionCode": 79,
+      "versionName": "4.5.1",
+      "versionCode": 80,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41164413,
-      "sha256": "127c119cc9e8c3a0204e99b9f126d9720da84298a647356439169e7af39038b4",
+      "size": 41164105,
+      "sha256": "0442ee6e6815ea1e004f807d6aa6a52e479eda929c457d5a8ce9e72558cfd53c",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.5.0/ROCKS-App-4.5.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.5.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.5.1/ROCKS-App-4.5.1.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.5.1",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 4.5.0",
+      "changesTitle": "ما الجديد في إصدار 4.5.1",
       "changes": [
-        "تفاصيل أوضح للتطبيقات مع تقديم التثبيت والجديد في الإصدار وإزالة الملاحظات المكررة من المكتبة.",
-        "المزيد من المساعدة في الإعدادات مع 30 سؤالًا قابلًا للبحث.",
-        "تذاكر دعم ومحادثات وسجل مرتبط بالتثبيت مع تأكيد الإغلاق أو الإغلاق بعد 24 ساعة من انتظار رد المستخدم.",
-        "تحسين استقبال الإشعارات في الخلفية مع مزامنة دورية احتياطية.",
-        "توحيد حماية قسم المطوّر والألعاب المدفوعة بالتحقق عبر أندرويد."
+        "تكبير أيقونات التطبيقات وأسمائها وأرقام الإصدارات في المكتبة.",
+        "تقديم زر التثبيت وعرض الجديد بعد معلومات الحجم والإصدار والنظام المطلوب.",
+        "اختصار تنبيه متطلبات التشغيل وإزالة الملاحظة الصفراء المكررة.",
+        "تحسين جلسة التحقق للمطوّر وإلغاء شرط شراء اللعبة داخل القسم المحمي."
       ],
       "features": [
         {
@@ -645,7 +644,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 79
+      "metadataVersionCode": 80
     },
     {
       "id": "wit-anime",
@@ -745,7 +744,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-13T16:45:54.721640+00:00",
+  "updatedAt": "2026-12-13T16:57:09.048853+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
