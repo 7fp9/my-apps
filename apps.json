@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "4.7.1",
-    "versionCode": 83
+    "versionName": "4.7.2",
+    "versionCode": 84
   },
   "apps": [
     {
@@ -605,25 +605,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "4.7.1",
-      "versionCode": 83,
+      "versionName": "4.7.2",
+      "versionCode": 84,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41181162,
-      "sha256": "dece08a5c6e310abc081fcf63ea58443a01219a6d68fa3b6821decc8e5cfd6bd",
+      "size": 41182474,
+      "sha256": "8246841c3af9eb29eae3a6da267f0b49c91eddee23737a7a96357f8468a83627",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.7.1/ROCKS-App-4.7.1.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.7.1",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.7.2/ROCKS-App-4.7.2.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.7.2",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 4.7.1",
+      "changesTitle": "ما الجديد في إصدار 4.7.2",
       "changes": [
-        "إغلاق التذكرة من رأس المحادثة وإشعار المطوّر عند الإغلاق.",
-        "تفريغ خانة الرسالة تلقائيًا عند نجاح الإرسال.",
-        "ألوان المحادثة تتبع السمة المختارة في المتجر.",
-        "تشفير نصوص الرسائل ومرفقات المحادثة في تخزين الخادم.",
-        "حفظ المحادثة وحذف بياناتها متاحان للمطوّر."
+        "حالة التثبيت ظاهرة على بطاقات مكتبة روكس آب. اللون الأخضر للتطبيق المثبّت والأحمر لغير المثبّت.",
+        "صندوق الدعم في ROCKS System يعرض التذاكر النشطة أولًا، والمغلقة في قسم قابل للطي.",
+        "عدّاد أحمر للرسائل غير المقروءة، ووقت صغير داخل كل بطاقة."
       ],
       "features": [
         {
@@ -645,7 +643,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 83
+      "metadataVersionCode": 84
     },
     {
       "id": "wit-anime",
@@ -745,7 +743,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-13T17:49:14.642129+00:00",
+  "updatedAt": "2026-12-13T18:06:06.048991+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
