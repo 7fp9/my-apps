@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "4.8.0",
-    "versionCode": 85
+    "versionName": "4.9.0",
+    "versionCode": 86
   },
   "apps": [
     {
@@ -605,24 +605,24 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "4.8.0",
-      "versionCode": 85,
+      "versionName": "4.9.0",
+      "versionCode": 86,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41189647,
-      "sha256": "07fa419c5f712b76a0b9336189ae27783f3d3a596c38fa5c4f0c3c950e02f240",
+      "size": 41189780,
+      "sha256": "cc2c52119b5ec497ebf333bdef73fea4f7bf251d344acdaa67128bc571604a8b",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.8.0/ROCKS-App-4.8.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.8.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v4.9.0/ROCKS-App-4.9.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v4.9.0",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 4.8.0",
+      "changesTitle": "ما الجديد في إصدار 4.9.0",
       "changes": [
-        "تبقى إجابات الأسئلة الشائعة مفتوحة حتى تطويها.",
-        "تصل ردود الدعم تلقائيًا وتظهر في مركز الإشعارات.",
-        "طلب إغلاق التذكرة يعرض خيار الإغلاق أو المتابعة.",
-        "شاشة صيانة بعدّاد وعودة تلقائية عند انتهاء الصيانة."
+        "روكس آب مجاني للجميع مع وصول بلا حدود.",
+        "إيقاف الباقات والتحويل والتفعيل والدفع الخاص بعضوية المتجر.",
+        "قسم العروض يوضح حالة التوفر أو الصيانة مع عرض متحرك للمنصات.",
+        "شاشة صيانة المتجر تدعم رسالة طويلة وصورة GIF متحركة."
       ],
       "features": [
         {
@@ -644,7 +644,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 85
+      "metadataVersionCode": 86
     },
     {
       "id": "wit-anime",
@@ -744,7 +744,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-15T16:54:30.408834+00:00",
+  "updatedAt": "2026-12-15T17:15:43.948014+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
