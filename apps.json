@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "5.8.6",
-    "versionCode": 102
+    "versionName": "5.8.7",
+    "versionCode": 103
   },
   "apps": [
     {
@@ -605,21 +605,21 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "5.8.6",
-      "versionCode": 102,
+      "versionName": "5.8.7",
+      "versionCode": 103,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41206733,
-      "sha256": "9446a0df86b2736af3eefd54c884f9437c35b114d582723cd2f5e2ca5cf63eff",
+      "size": 41206693,
+      "sha256": "5a5c77bf1d262306685fce4fd01a0156d4ba6d1404e14c537933609ec6cf9a4f",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v5.8.6/ROCKS-App-5.8.6.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v5.8.6",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v5.8.7/ROCKS-App-5.8.7.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v5.8.7",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 5.8.6",
+      "changesTitle": "ما الجديد في إصدار 5.8.7",
       "changes": [
-        "تحديث شروط الخصوصية لتوضيح مشاركة عنوان IP للاتصال مع المطوّر بعد موافقة المستخدم."
+        "إزالة ميزة مشاركة عنوان IP من روكس آب وتحديث شروط الخصوصية."
       ],
       "features": [
         {
@@ -641,7 +641,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 102
+      "metadataVersionCode": 103
     },
     {
       "id": "wit-anime",
@@ -741,7 +741,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-20T17:59:37.476856+00:00",
+  "updatedAt": "2026-12-20T18:08:47.817030+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
