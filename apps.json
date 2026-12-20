@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "5.8.1",
-    "versionCode": 98
+    "versionName": "5.8.2",
+    "versionCode": 99
   },
   "apps": [
     {
@@ -605,23 +605,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "5.8.1",
-      "versionCode": 98,
+      "versionName": "5.8.2",
+      "versionCode": 99,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41204041,
-      "sha256": "4661d4a298758b288311ae5ed0753047434d520f3aa77b86f5c4ce9a53a5c3d6",
+      "size": 41204333,
+      "sha256": "29282eee504d75393fefc3583b39dfaf39542808a4915e3559777bbd4853edd5",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v5.8.1/ROCKS-App-5.8.1.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v5.8.1",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v5.8.2/ROCKS-App-5.8.2.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v5.8.2",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 5.8.1",
+      "changesTitle": "ما الجديد في إصدار 5.8.2",
       "changes": [
-        "نافذة موافقة مختصرة تتبعها حركة ترحيب عند بدء الاستخدام.",
-        "ترتيب ردود الدعم الفني تحت عنوان الإعلانات وإصلاح الرجوع من الإشعارات إلى كل التطبيقات.",
-        "عرض حظر الوصول أثناء اتصال التطبيق مع عدّاد للمدة المتبقية."
+        "تكبير بطاقة إصدار أندرويد ومعلومات الجهاز، مع حركة مؤشر شحن البطارية.",
+        "تكبير شعار روكس آب وزر التحقق في شاشة حظر الوصول.",
+        "إزالة حركة الترحيب التي تعرض رقم الإصدار بعد الموافقة."
       ],
       "features": [
         {
@@ -643,7 +643,7 @@
       ],
       "mandatoryVersionCode": 64,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 98
+      "metadataVersionCode": 99
     },
     {
       "id": "wit-anime",
@@ -743,7 +743,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-20T01:17:59.503969+00:00",
+  "updatedAt": "2026-12-20T01:34:49.113536+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
