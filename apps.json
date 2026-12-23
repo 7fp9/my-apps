@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "6.0.1",
-    "versionCode": 110,
-    "releasedAt": "2026-12-23T09:16:04Z"
+    "versionName": "6.0.2",
+    "versionCode": 111,
+    "releasedAt": "2026-12-23T13:42:52Z"
   },
   "apps": [
     {
@@ -606,21 +606,21 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "6.0.1",
-      "versionCode": 110,
+      "versionName": "6.0.2",
+      "versionCode": 111,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 41249216,
-      "sha256": "0663d6cb47ca4dd480992ce08f8056167634bf8a1b051ab844ad1a96a02fb387",
+      "size": 41270197,
+      "sha256": "2e7e1803671597fd26dc63944bab257f749a7497fbc14f924f36da26b6458110",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v6.0.1/ROCKS-App-6.0.1.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v6.0.1",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v6.0.2/ROCKS-App-6.0.2.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v6.0.2",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في إصدار 6.0.1",
+      "changesTitle": "ما الجديد في إصدار 6.0.2",
       "changes": [
-        "إضافة معاينة تفاعلية لواجهة البيتا السابقة في صفحة حول روكس آب."
+        "العروض والهدايا اليومية بواجهة جديدة، وتذكرة استلام خاصة بالفائز."
       ],
       "features": [
         {
@@ -640,10 +640,10 @@
           "text": "انتقالات محسّنة وتأثير للضغط المطوّل، مع احترام تقليل الحركة."
         }
       ],
-      "mandatoryVersionCode": 110,
+      "mandatoryVersionCode": 111,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 110,
-      "releasedAt": "2026-12-23T09:16:04Z"
+      "metadataVersionCode": 111,
+      "releasedAt": "2026-12-23T13:42:52Z"
     },
     {
       "id": "wit-anime",
@@ -743,7 +743,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-23T09:16:07.326545+00:00",
+  "updatedAt": "2026-12-23T13:42:55.715206+00:00",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
