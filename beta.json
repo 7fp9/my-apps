@@ -1,33 +1,5 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:16:01.180831+00:00",
-  "beta": {
-    "id": "rocks-app",
-    "name": "ROCKS App",
-    "subtitle": "روكس أب",
-    "category": "apps",
-    "summary": "واجهة Liquid Glass التجريبية لروكس آب.",
-    "description": "إصدار اختياري يجرب واجهة بتأثير الزجاج المائي مع خطوات بدء جديدة وخط IBM Plex Sans Arabic وأيقونات المتجر الأصلية.",
-    "versionName": "5.9.5-beta",
-    "versionCode": 108,
-    "packageName": "com.rocks.app",
-    "minSdk": 26,
-    "android": "Android 8+",
-    "size": 42342965,
-    "sha256": "e8eadaa81a3dbac61b1b8f6683648b1a6c98eac853386c270f674c08a3db7f89",
-    "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-    "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v5.9.5-beta/ROCKS-App-5.9.5-beta.apk",
-    "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v5.9.5-beta",
-    "icon": "brand.svg",
-    "badge": "بيتا اختيارية",
-    "changesTitle": "ما الجديد في إصدار 5.9.5 بيتا",
-    "changes": [
-      "تجربة بدء بأربع خطوات للغة وأذونات أندرويد والمظهر.",
-      "واجهة Liquid Glass متكيّفة مع الجوال والتابلت، وتفاصيل منفصلة على الشاشات الواسعة.",
-      "تحقق من تحديثات المكتبة وتنزيل التحديثات المتاحة من شاشة واحدة.",
-      "شريط مستقل لمكتبة الذهبي وتنزيلاتها، مع تنسيق محدث للعروض والصيانة."
-    ],
-    "features": [],
-    "mandatoryVersionCode": 0
-  }
+  "updatedAt": "2026-12-23T08:53:59.111446+00:00",
+  "beta": null
 }
