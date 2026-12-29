@@ -1,5 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:53:59.111446+00:00",
-  "beta": null
+  "updatedAt": "2026-12-29T02:01:49.966448+00:00",
+  "beta": {
+    "id": "rocks-app-beta",
+    "name": "ROCKS App",
+    "subtitle": "روكس آب بيتا",
+    "category": "apps",
+    "packageName": "com.rocks.app",
+    "minSdk": 26,
+    "android": "Android 8+",
+    "icon": "brand.svg",
+    "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
+    "summary": "واجهة Liquid Glass التجريبية، مع قناة تحديث منفصلة.",
+    "description": "واجهة Liquid Glass التجريبية، مع قناة تحديث منفصلة.",
+    "features": [],
+    "badge": "بيتا اختيارية",
+    "versionName": "6.2.0-beta",
+    "versionCode": 117,
+    "metadataVersionCode": 117,
+    "mandatoryVersionCode": 0,
+    "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v6.2.0-beta/ROCKS-App-6.2.0-beta.apk",
+    "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v6.2.0-beta",
+    "size": 42448680,
+    "sha256": "03dc98aef839b280362da4f36977c831a9d45c155a3f060b71b87972b1505dea",
+    "changesTitle": "ما الجديد في إصدار 6.2.0-beta",
+    "changes": [
+      "واجهة Liquid Glass التجريبية، مع قناة تحديث منفصلة."
+    ]
+  }
 }
