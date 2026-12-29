@@ -646,11 +646,11 @@
     {
       "id": "wit-anime",
       "packageName": "app.witanime.mobile",
-      "versionCode": 7,
-      "versionName": "3.0",
+      "versionCode": 8,
+      "versionName": "4.0",
       "minSdk": 26,
-      "sha256": "b3dfbce7ae13bcd5a393b69210118cfd6e3969a5d64fac4880dc27ae0e7eaddb",
-      "size": 2751691,
+      "sha256": "25323fa1bfc0d54f775fea2823da8d04280269c430098fee39325a0d02f5cac8",
+      "size": 1049849,
       "certificateSha256": "8913bb2253196e28afa8496df74247fac5cd9b477990b770c2cd30fbf3642add",
       "icon": "wit-anime.svg",
       "supportedAbis": [
@@ -694,18 +694,17 @@
         }
       ],
       "changes": [
-        "استخدام نواة Rust لمعالجة قوائم الحلقات وبيانات التطبيق.",
-        "إضافة دفعات الحلقات الأقدم إلى القائمة الحالية دون إعادة رسمها بالكامل.",
-        "تحميل الصور خارج مسار المشغّل مع الإبقاء على أدوات التشغيل الأصلية."
+        "تحديث ROCKS ANIME WIT إلى 4.0 بالتوقيع الأصلي للتطبيق."
       ],
-      "metadataVersionCode": 7,
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/wit-anime-v3.0/ROCKS-ANIME-WIT-3.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/wit-anime-v3.0",
+      "metadataVersionCode": 8,
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/wit-anime-v4.0/ROCKS-ANIME-WIT-4.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/wit-anime-v4.0",
       "supportedDevices": [
         "phone",
         "tablet"
       ],
-      "changesTitle": "ما الجديد في إصدار 3.0"
+      "changesTitle": "ما الجديد في 4.0",
+      "releasedAt": "2026-12-29T22:15:25Z"
     },
     {
       "id": "hosh-war",
@@ -741,7 +740,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-29T21:47:49.154963+00:00",
+  "updatedAt": "2026-12-29T22:15:25Z",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
