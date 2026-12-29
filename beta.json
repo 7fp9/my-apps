@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:01:49.966448+00:00",
+  "updatedAt": "2026-12-29T03:01:45.535599+00:00",
   "beta": {
     "id": "rocks-app-beta",
     "name": "ROCKS App",
-    "subtitle": "روكس آب بيتا",
+    "subtitle": "روكس آب HTML بيتا",
     "category": "apps",
     "packageName": "com.rocks.app",
+    "versionName": "6.2.1-beta",
+    "versionCode": 121,
+    "metadataVersionCode": 121,
+    "mandatoryVersionCode": 0,
+    "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
+    "sha256": "4be48e085c228750245911ef2c50aa277db98cf7c0101d2a9e68dfb2ce53a0f0",
+    "size": 58036,
     "minSdk": 26,
     "android": "Android 8+",
     "icon": "brand.svg",
-    "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-    "summary": "واجهة Liquid Glass التجريبية، مع قناة تحديث منفصلة.",
-    "description": "واجهة Liquid Glass التجريبية، مع قناة تحديث منفصلة.",
-    "features": [],
-    "badge": "بيتا اختيارية",
-    "versionName": "6.2.0-beta",
-    "versionCode": 117,
-    "metadataVersionCode": 117,
-    "mandatoryVersionCode": 0,
-    "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v6.2.0-beta/ROCKS-App-6.2.0-beta.apk",
-    "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v6.2.0-beta",
-    "size": 42448680,
-    "sha256": "03dc98aef839b280362da4f36977c831a9d45c155a3f060b71b87972b1505dea",
-    "changesTitle": "ما الجديد في إصدار 6.2.0-beta",
+    "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v6.2.1-beta/ROCKS-App-6.2.1-beta.apk",
+    "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v6.2.1-beta",
+    "summary": "واجهة روكس آب التجريبية مبنية من ملف HTML المرفق، مع كتالوج مضمّن وروابط التحميل العامة.",
+    "description": "واجهة روكس آب التجريبية مبنية من ملف HTML المرفق، مع كتالوج مضمّن وروابط التحميل العامة.",
+    "changesTitle": "ما الجديد في إصدار 6.2.1 بيتا",
     "changes": [
-      "واجهة Liquid Glass التجريبية، مع قناة تحديث منفصلة."
-    ]
+      "واجهة روكس آب التجريبية مبنية من ملف HTML المرفق، مع كتالوج مضمّن وروابط التحميل العامة."
+    ],
+    "features": [],
+    "badge": "بيتا اختيارية"
   }
 }
