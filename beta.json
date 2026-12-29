@@ -1,31 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T06:31:19.198011+00:00",
-  "beta": {
-    "id": "rocks-app-beta",
-    "name": "ROCKS App",
-    "subtitle": "روكس آب بيتا",
-    "category": "apps",
-    "packageName": "com.rocks.app",
-    "versionName": "6.2.2-beta",
-    "versionCode": 122,
-    "metadataVersionCode": 122,
-    "mandatoryVersionCode": 0,
-    "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-    "sha256": "ca54e528163f6c4c7ae19f81020d34e2f56925d9d0895e2bd832cb08ca8ce63d",
-    "size": 42450865,
-    "minSdk": 26,
-    "android": "Android 8+",
-    "icon": "brand.svg",
-    "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v6.2.2-beta/ROCKS-App-6.2.2-beta.apk",
-    "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v6.2.2-beta",
-    "summary": "استعادة واجهة 6.2.0 وتحسين الزجاج والألوان والتباين والشريط السفلي، مع إشعار مستقر اختياري وإعداد بدء لمرة واحدة.",
-    "description": "استعادة واجهة 6.2.0 وتحسين الزجاج والألوان والتباين والشريط السفلي، مع إشعار مستقر اختياري وإعداد بدء لمرة واحدة.",
-    "changesTitle": "ما الجديد في إصدار 6.2.2 بيتا",
-    "changes": [
-      "استعادة واجهة 6.2.0 وتحسين الزجاج والألوان والتباين والشريط السفلي، مع إشعار مستقر اختياري وإعداد بدء لمرة واحدة."
-    ],
-    "features": [],
-    "badge": "بيتا اختيارية"
-  }
+  "updatedAt": "2026-12-29T13:50:35Z",
+  "beta": null,
+  "closed": true
 }
