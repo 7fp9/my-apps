@@ -646,11 +646,11 @@
     {
       "id": "wit-anime",
       "packageName": "app.witanime.mobile",
-      "versionCode": 8,
-      "versionName": "4.0",
+      "versionCode": 12,
+      "versionName": "5",
       "minSdk": 26,
-      "sha256": "25323fa1bfc0d54f775fea2823da8d04280269c430098fee39325a0d02f5cac8",
-      "size": 1049849,
+      "sha256": "f2a6db1e5784d112e4cf82107a52ec83ba1b1a66360930cfd682b35ec89924c1",
+      "size": 1044522,
       "certificateSha256": "8913bb2253196e28afa8496df74247fac5cd9b477990b770c2cd30fbf3642add",
       "icon": "wit-anime.svg",
       "supportedAbis": [
@@ -694,17 +694,17 @@
         }
       ],
       "changes": [
-        "تحديث ROCKS ANIME WIT إلى 4.0 بالتوقيع الأصلي للتطبيق."
+        "تحسين سلاسة التمرير، وتخفيف معالجة الصور، وحفظ دفعات الحلقات الأقدم، وتحسين التنقل."
       ],
-      "metadataVersionCode": 8,
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/wit-anime-v4.0/ROCKS-ANIME-WIT-4.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/wit-anime-v4.0",
+      "metadataVersionCode": 12,
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/wit-anime-v5/ROCKS-ANIME-WIT-5.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/wit-anime-v5",
       "supportedDevices": [
         "phone",
         "tablet"
       ],
-      "changesTitle": "ما الجديد في 4.0",
-      "releasedAt": "2026-12-29T22:15:25Z"
+      "changesTitle": "ما الجديد في 5",
+      "releasedAt": "2026-12-30T23:08:18Z"
     },
     {
       "id": "hosh-war",
@@ -740,7 +740,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-30T22:42:25Z",
+  "updatedAt": "2026-12-30T23:08:18Z",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
