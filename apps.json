@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "store": {
     "name": "ROCKS App",
-    "versionName": "7.3.0",
-    "versionCode": 217,
-    "releasedAt": "2026-12-31T21:55:46Z"
+    "versionName": "7.4.0",
+    "versionCode": 218,
+    "releasedAt": "2026-12-31T23:02:12Z"
   },
   "apps": [
     {
@@ -562,24 +562,23 @@
       "category": "apps",
       "summary": "تطبيقاتك وألعابك في مكان واحد.",
       "description": "مكتبة روكس للتطبيقات والألعاب بنواة Rust، بتنزيل داخل التطبيق و19 سمة ملونة وصفحات للتحديثات وحول المتجر. السمة الافتراضية سينمائية بالأسود والرمادي والأحمر، مع ترتيب الرئيسية السابق وتحسينات الحركة. صندوق إعلانات لرسائل المطوّر وعروضه.",
-      "versionName": "7.3.0",
-      "versionCode": 217,
+      "versionName": "7.4.0",
+      "versionCode": 218,
       "packageName": "com.rocks.app",
       "minSdk": 26,
       "android": "Android 8+",
-      "size": 47778764,
-      "sha256": "b1dc851f2809b986ebd096bce69922c3f544febc072bc7a55afa313ce4dd5af3",
+      "size": 47829441,
+      "sha256": "5284c1e1f6cab71469bf77e471c9a2ce569b8b644a0c7aa9f9b74d2562ba9d92",
       "certificateSha256": "0104df1639b77a23eccccdfd62c1141ad19696ac3afef06cef68945d4b3528b2",
-      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v7.3.0/ROCKS-App-7.3.0.apk",
-      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v7.3.0",
+      "downloadUrl": "https://github.com/7fp9/my-apps/releases/download/rocks-app-v7.4.0/ROCKS-App-7.4.0.apk",
+      "releaseUrl": "https://github.com/7fp9/my-apps/releases/tag/rocks-app-v7.4.0",
       "icon": "brand.svg",
       "badge": "مستقرة",
-      "changesTitle": "ما الجديد في 7.3.0",
+      "changesTitle": "ما الجديد في 7.4.0",
       "changes": [
-        "تحسين حذف التنزيلات المكتملة وحساب المساحة.",
-        "متجر التطبيقات التجريبي 2.0 مع دليل الشركات وخيارات العرض ودرع التوافق.",
-        "منشورات خاصة بين المستخدم والمطور مع دعم الصور المتعددة.",
-        "عودة عروض البيكسل وتقويم هدية اليوم بتوقيت الرياض."
+        "تحسين تعديل الملف الشخصي ونشر الصور وإضافة منشورات لمدة 24 ساعة أو لمشاهدة واحدة للمطور.",
+        "توسيع دليل الشركات وإضافة أقسام المتصفحات والضغط وتشغيل الفيديو وإدارة التطبيقات المثبتة.",
+        "تحسين واجهة العروض وشاشات الصيانة وحظر الوصول."
       ],
       "features": [
         {
@@ -599,10 +598,10 @@
           "text": "انتقالات محسّنة وتأثير للضغط المطوّل، مع احترام تقليل الحركة."
         }
       ],
-      "mandatoryVersionCode": 217,
+      "mandatoryVersionCode": 218,
       "mandatoryMessage": "حدّث روكس آب إلى الإصدار المستقر 3.1.3 لمتابعة الاستخدام.",
-      "metadataVersionCode": 217,
-      "releasedAt": "2026-12-31T21:55:46Z"
+      "metadataVersionCode": 218,
+      "releasedAt": "2026-12-31T23:02:12Z"
     },
     {
       "id": "wit-anime",
@@ -701,7 +700,7 @@
     "uptodown": false,
     "apkmirror": false
   },
-  "updatedAt": "2026-12-31T21:55:46Z",
+  "updatedAt": "2026-12-31T23:02:12Z",
   "premiumPromotion250": {
     "startsAt": 1793990133000,
     "endsAt": 1794249333000
